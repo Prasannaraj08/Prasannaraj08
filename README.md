@@ -61,12 +61,4 @@
 - **Highlights:** Sliding-window token-bucket rate limiting (`Retry-After: 10`), CORS pre-flight governor, RS256 JWKS key distribution (`/.well-known/jwks.json`), and distributed `X-Request-ID` telemetry.
 
 ---
-
-## 📈 GitHub Statistics
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prasannaraj08&show_icons=true&theme=radical&hide_border=true" alt="Prasannaraj08's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prasannaraj08&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
-</div>
-
----
 *“Simplicity is prerequisite for reliability.” — Edsger W. Dijkstra*
