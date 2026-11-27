@@ -1,4 +1,4 @@
-# Hi, I'm Prasanna Raj ⚡
+# Hi, I'm Prasannaraj T
 ### *Dual-Degree Scholar • Embedded Intelligence • Distributed AI Systems*
 
 <div align="left">
