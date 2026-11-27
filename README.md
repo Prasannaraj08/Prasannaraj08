@@ -1,64 +1,80 @@
-# Hi there, I'm Prasanna Raj 👋
-### *Data Scientist • ML Systems Engineer • IIT Madras BS Degree*
+# Hi, I'm Prasanna Raj ⚡
+### *Dual-Degree Scholar • Embedded Intelligence • Distributed AI Systems*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com)
-[![IIT Madras](https://img.shields.io/badge/IIT%20Madras-BS%20Degree-D32F2F?logo=academia&logoColor=white)](https://study.iitm.ac.in/ds/)
-[![GitHub](https://img.shields.io/badge/GitHub-Prasannaraj08-181717?logo=github&logoColor=white)](https://github.com/Prasannaraj08)
-
----
-
-## 🚀 About Me
-- 🎓 **Undergraduate Scholar** at **Indian Institute of Technology Madras (IITM)** pursuing BS in Data Science & Applications.
-- 💡 **Engineering Focus:** Scalable Distributed Backend Microservices, Enterprise Business Intelligence, High-Performance Web Applications, Audio & Media Signal Processing, and Applied Machine Learning.
-- 🛠 Building end-to-end production systems from AI-assisted analytics platforms to responsive, cloud-deployed client applications.
+<div align="left">
+  <a href="https://study.iitm.ac.in/ds/"><img src="https://img.shields.io/badge/IIT%20Madras-BS%20in%20Data%20Science%20%26%20Applications-D32F2F?style=for-the-badge&logo=academia&logoColor=white" alt="IIT Madras BS" /></a>
+  <a href="https://kalasalingam.ac.in/"><img src="https://img.shields.io/badge/Kalasalingam%20Academy%20(KARE)-B.Tech%20in%20ECE-1E3A8A?style=for-the-badge&logo=electron&logoColor=white" alt="KARE ECE" /></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Prasannaraj08"><img src="https://img.shields.io/badge/GitHub-Prasannaraj08-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
 
 ---
 
-## 🛠 Tech Stack & Core Competencies
+## ⚡ Executive Bio & Academic Trajectory
 
-| Domain | Technologies |
+I bridge the gap between **Silicon and Software** — combining physical-layer hardware intuition with high-level distributed machine learning architectures.
+
+- 🎓 **Dual-Degree Scholar:**
+  - **B.Tech in Electronics & Communication Engineering (ECE)** — *Kalasalingam Academy of Research and Education (KARE)*
+  - **Bachelor of Science (BS) in Data Science & Applications** — *Indian Institute of Technology Madras (IITM)*
+- 🔬 **Core Focus:** Embedded Machine Learning (Edge AI/TinyML), High-Throughput Distributed Microservices, Real-time Audio Signal Processing, and Enterprise Business Intelligence Systems.
+- 🎯 **Engineering Philosophy:** *"From register-level hardware control to cloud-native distributed microservices, simplicity and determinism drive reliability."*
+
+---
+
+## 🛠 Multi-Disciplinary Tech Stack
+
+```ascii
+[ Hardware & Physical Layer ] ──► [ Edge AI & DSP ] ──► [ Microservices ] ──► [ Cloud & Web Engines ]
+   RISC-V / ARM / Verilog            Web Audio / FFT       FastAPI / REST         React 18 / Vite / Vercel
+```
+
+| Dimension | Technologies & Frameworks |
 |---|---|
-| **Languages** | Python 3, JavaScript (ES6+), TypeScript, Java, SQL, HTML5 / CSS3 |
-| **Backend & APIs** | FastAPI, Uvicorn, Express.js, Flask, Node.js, RESTful Architecture, JWT / RSA Auth, WebSockets |
-| **Frontend & UI** | React 18, Vite, Tailwind CSS, Lucide Icons, Jinja2, Responsive Mobile-First Design |
-| **AI & Analytics** | Groq Cloud LLM Engine (Llama 3, GPT-OSS), Telemetry Extraction, RAG Architectures, Statistical Modeling |
-| **Media & Audio** | Web Audio API, MediaStream Recording API, Canvas Spectrum Visualizers |
-| **DevOps & Cloud** | Vercel Serverless, Git, Docker, Maven, GitHub Actions, Vercel CLI |
+| **Hardware & Electronics (ECE)** | Embedded C, Verilog HDL, Circuit Theory, Signal Processing, Microcontrollers (ARM / ESP32 / Arduino), MATLAB |
+| **Data Science & Systems (IITM)** | Python 3, Pandas, NumPy, Scikit-Learn, PyTorch, SQL, Asymmetric Cryptography (RS256) |
+| **Backend & Cloud Architecture** | FastAPI, Uvicorn, Flask, Express.js, Node.js, Vercel Serverless, Docker, Rate-Limiting Engines |
+| **Frontend & Audio Processing** | React 18, TypeScript, Vite, Tailwind CSS, Web Audio API, MediaStream Recording API, Chart.js |
+| **Tooling & Engineering Operations** | Git, GitHub Actions, Linux / Bash, PowerShell, Maven, Postman, Vite Bundler |
 
 ---
 
-## 🌟 Featured Engineering Projects
+## 🌟 Flagship Production Projects
 
 ### 📊 [Catalyst-V7](https://github.com/Prasannaraj08/Catalyst-V7) — *Enterprise AI Business Intelligence Studio*
 - **Live Deployment:** [business-analystt.vercel.app/app](https://business-analystt.vercel.app/app)
-- **Tech:** Python, Flask, Groq Cloud API (`openai/gpt-oss-120b`), Vercel Serverless, Tailwind CSS, Chart.js
-- **Highlights:** Autonomous 6-stage executive report generation (C-suite business intelligence, data quality assessment, statistical telemetry, AI readiness score, prioritized action plans, and Power BI/Tableau dashboard layouts).
+- **Stack:** Python, Flask, Groq Cloud API (`openai/gpt-oss-120b`), Tailwind CSS, Vercel Serverless
+- **Engineering Highlights:** Full-cycle automated C-suite report generation across 6 strategic pillars: executive domain detection, statistical telemetry, automated data quality grading, ROI-prioritized action roadmaps, and auto-generated Power BI / Tableau dashboard blueprints.
 
-### 🎵 [CRAZE-music](https://github.com/Prasannaraj08/Craze-music) — *Modern Web & Hybrid Audio Player*
+### 🎵 [CRAZE-music](https://github.com/Prasannaraj08/Craze-music) — *Modern Web & Hybrid Audio Workstation*
 - **Live Deployment:** [duo-music-ashen.vercel.app](https://duo-music-ashen.vercel.app)
-- **Tech:** React 18, Vite, Tailwind CSS, Web Audio API, Capacitor
-- **Highlights:** Dynamic frequency visualizer, custom audio equalization, responsive touch-first controls, client-side playlist state management, and hybrid mobile readiness.
+- **Stack:** React 18, Vite, Tailwind CSS, Web Audio API, Capacitor
+- **Engineering Highlights:** Low-latency Web Audio pipeline with real-time dynamic frequency spectrum visualization, multi-band parametric equalization, and touch-first responsive mobile interface.
 
 ### 📹 [Screen-recorder](https://github.com/Prasannaraj08/Screen-recorder) & [Recorder](https://github.com/Prasannaraj08/Recorder)
-- **Tech:** Vanilla JavaScript, HTML5 Canvas, MediaStream API
-- **Highlights:** Zero-dependency client-side screen capture with live audio stream multiplexing and instant `.webm` chunk streaming.
+- **Stack:** Pure Vanilla JavaScript, HTML5 Canvas, MediaStream Recording API
+- **Engineering Highlights:** Zero-dependency in-browser screen and audio capture engine streaming chunked `.webm` recordings locally with real-time waveform visualizers.
 
-### 🏥 [MediCare](https://github.com/Prasannaraj08/MediCare) & [hospital-](https://github.com/Prasannaraj08/hospital-)
-- **Tech:** Java 17+, Jakarta EE, Maven, MySQL, Docker
-- **Highlights:** Comprehensive hospital management architecture with relational DDL schema and production WAR packaging.
+### 🏥 [MediCare](https://github.com/Prasannaraj08/MediCare) — *Hospital Management & Clinical Operations Suite*
+- **Stack:** Java 17+, Jakarta EE, Maven, MySQL, Docker
+- **Engineering Highlights:** Enterprise-grade patient scheduling and clinical records system packaged as a production WAR deployment with relational DDL schema.
 
 ### 👔 [ABespoke](https://github.com/Prasannaraj08/ABespoke) — *Bespoke Apparel Commerce Suite*
-- **Tech:** TypeScript, React, Vite, Express.js
-- **Highlights:** Full-stack customized apparel styling portal with cart persistence and role-based administration dashboards.
+- **Stack:** TypeScript, React, Vite, Express.js, Tailwind CSS
+- **Engineering Highlights:** Full-stack customized apparel commerce platform with cart persistence and role-based administration dashboards.
 
 ---
 
-## 📚 Academic Coursework & Assignments (IIT Madras)
+## 🏛 Academic Engineering & Research (IIT Madras)
 
-### 🛡 [GA2](https://github.com/Prasannaraj08/GA2) & [ga2-files](https://github.com/Prasannaraj08/ga2-files) — *IITM Microservice Assignment*
+### 🛡 [GA2](https://github.com/Prasannaraj08/GA2) — *High-Throughput Microservice & Rate-Limiting Gateway*
 - **Institution:** Indian Institute of Technology Madras (IITM BS in Data Science)
-- **Tech:** FastAPI, PyJWT, Cryptography, Uvicorn
-- **Highlights:** Sliding-window token-bucket rate limiting (`Retry-After: 10`), CORS pre-flight governor, RS256 JWKS key distribution (`/.well-known/jwks.json`), and distributed `X-Request-ID` telemetry.
+- **Stack:** Python, FastAPI, PyJWT, Cryptography, Uvicorn
+- **Engineering Highlights:** Sliding-window token-bucket rate-limiting engine (`Retry-After: 10`), CORS pre-flight policy manager, distributed `X-Request-ID` telemetry, and asymmetric RS256 JWKS public key distribution (`/.well-known/jwks.json`).
 
 ---
-*“Simplicity is prerequisite for reliability.” — Edsger W. Dijkstra*
+
+<div align="center">
+  <sub>Engineered with rigor across ECE hardware and Data Science architectures.</sub><br/>
+  <sub><i>"Simplicity is prerequisite for reliability." — Edsger W. Dijkstra</i></sub>
+</div>
