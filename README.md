@@ -63,6 +63,10 @@ I bridge the gap between **Silicon and Software** — combining physical-layer h
 - **Stack:** TypeScript, React, Vite, Express.js, Tailwind CSS
 - **Engineering Highlights:** Full-stack customized apparel commerce platform with cart persistence and role-based administration dashboards.
 
+### 📦 [stockist-orders](https://github.com/Prasannaraj08/stockist-orders) — *Visharaa Biotesch Stockist Ordering Platform*
+- **Stack:** MongoDB, Express.js, React, Node.js, Android WebView
+- **Engineering Highlights:** Full-stack B2B stockist ordering platform and companion Android mobile app with unified brand identity and order management workflows.
+
 ---
 
 ## 🏛 Academic Engineering & Research (IIT Madras)
